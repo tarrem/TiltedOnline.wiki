@@ -7,7 +7,7 @@
 - [ ] Support Fallout 4 Together
 - [ ] Implement player count and server capacity
 - [ ] Improve comments slightly
-- [ ] Non-C-style casts
-- [ ] Replace `std::string` and `std::to_string` with C-strings
+- [x] Non-C-style casts
+- [x] Replace `std::string` and `std::to_string` with C-strings
 - [ ] Test connect/disconnect player duplication glitch
 - [ ] Proper encapsulation
