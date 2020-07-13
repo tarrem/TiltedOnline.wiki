@@ -1,0 +1,5 @@
+- [ ] Create Discord app
+     - [ ] Upload art asset(s)
+          - Currently handles a "large image" with key `sktlogobig`
+- [ ] Replace `DiscordService::mc_clientId` with official Skyrim Together app client id
+- [ ] Finalize Activity content (logo, name, status, details, etc.)
