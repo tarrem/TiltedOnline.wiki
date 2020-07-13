@@ -7,3 +7,4 @@
 - [ ] Support Fallout 4 Together
 - [ ] Implement player count and server capacity
 - [ ] Improve comments slightly
+- [ ] Non-C-style casts
