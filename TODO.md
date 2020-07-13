@@ -9,3 +9,4 @@
 - [ ] Improve comments slightly
 - [ ] Non-C-style casts
 - [ ] Replace `std::string` and `std::to_string` with C-strings
+- [ ] Test connect/disconnect player duplication glitch
