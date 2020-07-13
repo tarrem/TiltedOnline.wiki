@@ -10,8 +10,9 @@
 - [x] Improve comments slightly
 - [x] Non-C-style casts
 - [x] Replace `std::string` and `std::to_string` with C-strings
-- [ ] Test connect/disconnect player duplication glitch
+- [x] Test connect/disconnect player duplication glitch
 - [ ] Better encapsulation
 - [ ] Parse JSON log message
 - [ ] Large Image Text flavor text(?)
 - [ ] Complete ImGui serialization
+- [ ] Member variable discord callbacks
