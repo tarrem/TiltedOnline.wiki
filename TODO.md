@@ -11,7 +11,8 @@
 - [x] Non-C-style casts
 - [x] Replace `std::string` and `std::to_string` with C-strings
 - [x] Test connect/disconnect player duplication glitch
-- [ ] Better encapsulation
+- [x] Better encapsulation
+- [ ] Restructure SRP and possible inheritance
 - [ ] Parse JSON log message
 - [ ] Large Image Text flavor text(?)
 - [ ] Complete ImGui serialization
