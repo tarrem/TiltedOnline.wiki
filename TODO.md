@@ -8,3 +8,4 @@
 - [ ] Implement player count and server capacity
 - [ ] Improve comments slightly
 - [ ] Non-C-style casts
+- [ ] Replace `std::string` and `std::to_string` with C-strings
