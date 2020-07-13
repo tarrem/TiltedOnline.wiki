@@ -5,9 +5,13 @@
           - discord_game_sdk.dll to be manually copied to bin/x64
 - [ ] Update Activity from main menu
 - [ ] Support Fallout 4 Together
+     - [ ] Test Fallout 4
 - [ ] Implement player count and server capacity
-- [ ] Improve comments slightly
+- [x] Improve comments slightly
 - [x] Non-C-style casts
 - [x] Replace `std::string` and `std::to_string` with C-strings
 - [ ] Test connect/disconnect player duplication glitch
-- [ ] Proper encapsulation
+- [ ] Better encapsulation
+- [ ] Parse JSON log message
+- [ ] Large Image Text flavor text(?)
+- [ ] Complete ImGui serialization
