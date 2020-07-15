@@ -3,6 +3,7 @@
      - i.e. add assets to both, set activity based on current activity (already done)
 - [ ] Restructure SRP and possible inheritance
 - [ ] Implement player count and server capacity
+     - Is there a max capacity?
 - [ ] Fix build system / include Discord Game SDK properly
      - Currently requires:
           - Visual Studio to be manually pointed to the absolute path for discord_game_sdk.dll.lib
