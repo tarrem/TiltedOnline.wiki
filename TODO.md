@@ -4,8 +4,8 @@
           - Visual Studio to be manually pointed to the absolute path for discord_game_sdk.dll.lib
           - discord_game_sdk.dll to be manually copied to bin/x64
 - [ ] Update Activity from main menu
-- [ ] Support Fallout 4 Together
-     - [ ] Test Fallout 4
+- [x] Support Fallout 4 Together
+     - [x] Test Fallout 4
 - [ ] Implement player count and server capacity
 - [x] Improve comments slightly
 - [x] Non-C-style casts
@@ -15,5 +15,6 @@
 - [ ] Restructure SRP and possible inheritance
 - [ ] Parse JSON log message
 - [ ] Large Image Text flavor text(?)
-- [ ] Complete ImGui serialization
+- [x] Complete ImGui visualization
+     - Note: don't try to Activity print values that don't exist
 - [ ] Member variable discord callbacks
