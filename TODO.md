@@ -1,20 +1,20 @@
 # Rich Presence TODO
+- [ ] Restructure SRP and possible inheritance
+- [ ] Implement player count and server capacity
 - [ ] Fix build system / include Discord Game SDK properly
      - Currently requires:
           - Visual Studio to be manually pointed to the absolute path for discord_game_sdk.dll.lib
           - discord_game_sdk.dll to be manually copied to bin/x64
 - [ ] Update Activity from main menu
+- [ ] Member variable discord callbacks
+- [ ] Parse JSON log message
+- [ ] Large Image Text flavor text(?)
 - [x] Support Fallout 4 Together
      - [x] Test Fallout 4
-- [ ] Implement player count and server capacity
 - [x] Improve comments slightly
 - [x] Non-C-style casts
 - [x] Replace `std::string` and `std::to_string` with C-strings
 - [x] Test connect/disconnect player duplication glitch
 - [x] Better encapsulation
-- [ ] Restructure SRP and possible inheritance
-- [ ] Parse JSON log message
-- [ ] Large Image Text flavor text(?)
 - [x] Complete ImGui visualization
      - Note: don't try to Activity print values that don't exist
-- [ ] Member variable discord callbacks
