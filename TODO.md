@@ -1,10 +1,10 @@
 # Rich Presence TODO
-- [ ] Only use one Discord app / client ID
-     - i.e. add assets to both, set activity based on current activity (already done)
+
 - [ ] Restructure SRP and ~~possible inheritance~~ component architecture
      - e.g. Activity and Achievements
 - [ ] Implement player count and server capacity
      - Is there a max capacity?
+     - GameServer::GetClientCount
 - [ ] Fix build system / include Discord Game SDK properly
      - Currently requires:
           - Visual Studio to be manually pointed to the absolute path for discord_game_sdk.dll.lib
@@ -22,3 +22,5 @@
 - [x] Better encapsulation
 - [x] Complete ImGui visualization
      - Note: don't try to Activity print values that don't exist
+- [ ] ~~Only use one Discord app / client ID~~ Not possible, name tied to ID, which is read only
+     - ~~i.e. add assets to both, set activity based on current activity (already done)~~
