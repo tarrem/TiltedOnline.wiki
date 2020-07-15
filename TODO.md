@@ -1,5 +1,6 @@
 # Rich Presence TODO
 - [ ] Only use one Discord app / client ID
+     - i.e. add assets to both, set activity based on current activity (already done)
 - [ ] Restructure SRP and possible inheritance
 - [ ] Implement player count and server capacity
 - [ ] Fix build system / include Discord Game SDK properly
